@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="RiskOfSelf — independent research on behavioral decision-making in investing.">
+<title>RiskOfSelf — The market isn't the only risk.</title>
+<style>
+:root{--paper:#f5f2eb;--paper2:#e8eee9;--ink:#171b1c;--muted:#65706d;--line:#cbd4cf;--green:#0b806b;--green2:#075d4f;--blue:#244a70;--orange:#e7763d;--white:#fffdf8;--shadow:0 24px 70px rgba(34,35,30,.12)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f7f8f6;color:var(--ink);font-family:Georgia,"Times New Roman",serif;line-height:1.5}a{color:inherit;text-decoration:none}button,input,select{font:inherit}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}.top{height:34px;background:var(--ink);color:#e9ece7;font:11px/34px Inter,Arial,sans-serif;text-align:center;letter-spacing:.03em}.top b{color:#8fe0c8}.nav{height:76px;border-bottom:1px solid rgba(23,27,28,.1);display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font:800 17px/1 Inter,Arial,sans-serif;letter-spacing:-.03em;display:flex;align-items:center;gap:10px}.logo{width:27px;height:29px;position:relative;border:2px solid var(--ink);border-radius:8px 8px 13px 13px;display:inline-block}.logo:after{content:"";position:absolute;left:5px;right:5px;bottom:6px;height:2px;background:var(--green);transform:rotate(-16deg)}nav{display:flex;gap:26px;font:600 12px Inter,Arial,sans-serif;color:#4e5758}.navbtn{background:var(--ink);color:white;padding:11px 16px;border-radius:8px;font:700 12px Inter,Arial,sans-serif}.slide{min-height:calc(100vh - 110px);display:flex;align-items:center;padding:72px 0;border-bottom:1px solid var(--line);overflow:hidden}.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:60px;align-items:center}.eyebrow{font:800 10px Inter,Arial,sans-serif;text-transform:uppercase;letter-spacing:.16em;color:var(--green2);margin:0 0 18px}.hero h1{font-size:clamp(48px,7vw,82px);line-height:.94;letter-spacing:-.055em;margin:0 0 25px;max-width:700px}.hero h1 em{font-weight:400}.lede{font-size:21px;line-height:1.45;color:#4d5656;max-width:650px}.actions{display:flex;gap:18px;align-items:center;margin-top:28px}.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 18px;border-radius:8px;background:var(--ink);color:white;font:800 12px Inter,Arial,sans-serif}.link{font:700 12px Inter,Arial,sans-serif;text-decoration:underline;text-underline-offset:4px}.mini-note{margin-top:25px;color:#717876;font:11px Inter,Arial,sans-serif}.card{background:var(--white);border:1px solid #d9d4ca;box-shadow:var(--shadow);border-radius:14px;overflow:hidden;transform:rotate(.7deg)}.card-head,.card-foot{padding:14px 18px;border-bottom:1px solid #ded9cf;display:flex;justify-content:space-between;font:700 10px Inter,Arial,sans-serif;text-transform:uppercase;letter-spacing:.1em;color:#707775}.card-foot{border-top:1px solid #ded9cf;border-bottom:0;text-transform:none;letter-spacing:0;font-weight:500}.screen{padding:20px}.ticker{display:flex;justify-content:space-between;align-items:end;margin-bottom:12px}.ticker small,.label{font:700 9px Inter,Arial,sans-serif;text-transform:uppercase;letter-spacing:.1em;color:#7a817f}.ticker strong{font:800 27px Inter,Arial,sans-serif}.price{text-align:right}.price strong{font:800 16px Inter,Arial,sans-serif}.up{color:var(--green2);font:700 10px Inter,Arial,sans-serif}.chart{height:170px;border:1px solid #e2ddd4;border-radius:9px;background:linear-gradient(#ffffff,#f1f5f3);position:relative;overflow:hidden}.chart svg{width:100%;height:100%}.signal{margin-top:14px;padding:13px;border:1px solid #ded9cf;border-radius:9px}.signal-row{display:flex;justify-content:space-between;gap:12px;font:700 11px Inter,Arial,sans-serif}.bar{height:6px;background:#e4e1d8;border-radius:99px;margin-top:8px;overflow:hidden}.bar i{display:block;height:100%;background:var(--orange);width:81%}.verdict{margin-top:12px;padding:15px;background:#e9f1ed;border-radius:9px}.verdict strong{font:800 15px Inter,Arial,sans-serif}.verdict p{font:11px/1.45 Inter,Arial,sans-serif;color:#53605d;margin:5px 0 0}.two{display:grid;grid-template-columns:.8fr 1.2fr;gap:80px;align-items:start}.h2{font-size:clamp(38px,5vw,58px);line-height:1;letter-spacing:-.045em;margin:0}.copy{font-size:19px;color:#505958;max-width:700px}.copy strong{color:var(--ink)}.bias-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:32px}.bias{background:var(--white);border:1px solid var(--line);padding:22px;border-radius:10px}.bias .num{font:800 10px Inter,Arial,sans-serif;color:var(--green2)}.bias h3{margin:8px 0 5px;font:800 18px Inter,Arial,sans-serif}.bias p{margin:0;color:#6c7472;font:12px/1.5 Inter,Arial,sans-serif}.method{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:34px}.step{padding:22px;background:var(--white);border:1px solid var(--line);border-radius:10px;min-height:180px}.step b{font:800 11px Inter,Arial,sans-serif;color:var(--green2)}.step h3{font:800 17px Inter,Arial,sans-serif;margin:16px 0 7px}.step p{font:12px/1.5 Inter,Arial,sans-serif;color:#68706f;margin:0}.research-grid{display:grid;grid-template-columns:1fr .9fr;gap:60px;align-items:center}.paper{background:#fffdf8;border:1px solid #d8d1c6;padding:30px;box-shadow:var(--shadow);transform:rotate(-.7deg)}.paper small{font:700 9px Inter,Arial,sans-serif;text-transform:uppercase;letter-spacing:.12em;color:#7a817f}.paper hr{border:0;border-top:1px solid #ded9cf;margin:17px 0}.paper blockquote{font-size:24px;line-height:1.35;margin:0}.paper cite{display:block;margin-top:18px;font:11px Inter,Arial,sans-serif;color:#717875}.join-grid{display:grid;grid-template-columns:1fr .8fr;gap:70px;align-items:center}.formbox{background:var(--white);border:1px solid var(--line);padding:26px;border-radius:12px;box-shadow:var(--shadow)}label{display:block;font:800 10px Inter,Arial,sans-serif;text-transform:uppercase;letter-spacing:.1em;margin:0 0 7px}input,select{width:100%;padding:13px 12px;margin:0 0 15px;border:1px solid #cbc6bc;border-radius:7px;background:#fffefa;color:var(--ink);outline:none}input:focus,select:focus{border-color:var(--green)}.full{width:100%;justify-content:center;border:0;cursor:pointer}.privacy{margin:13px 0 0;font:10px/1.45 Inter,Arial,sans-serif;color:#606866}.github{margin-top:12px;padding-top:12px;border-top:1px solid #ded9cf;font:10px/1.45 Inter,Arial,sans-serif;color:#727977}.status{min-height:18px;margin:8px 0 0;font:700 11px Inter,Arial,sans-serif;color:var(--green2)}footer{padding:28px 0;font:10px Inter,Arial,sans-serif;color:#747b79}.foot{display:flex;justify-content:space-between;gap:20px}.legal{max-width:760px;margin-top:10px;line-height:1.5}@media(max-width:850px){nav{display:none}.hero-grid,.two,.research-grid,.join-grid{grid-template-columns:1fr}.slide{min-height:auto;padding:58px 0}.method{grid-template-columns:1fr 1fr}.hero h1{font-size:56px}.card{transform:none}}@media(max-width:560px){.wrap{width:min(100% - 26px,1120px)}.method,.bias-grid{grid-template-columns:1fr}.hero h1{font-size:48px}.lede{font-size:18px}.actions{flex-wrap:wrap}.top{font-size:10px}}
+
+/* FINAL PALETTE OVERRIDE */
+body{background:#f7f8f6!important}
+.slide{background:#f7f8f6!important}
+#why{background:#e9efec!important}
+#method{background:#ffffff!important}
+#research{background:#e9efec!important}
+#join{background:#075548!important;color:#fff}
+footer{background:#111817!important;color:#d7dfdc}
+.card,.paper,.formbox,.bias,.step{background:#fff!important}
+.chart{background:linear-gradient(#fff,#f1f5f3)!important}
+.verdict{background:#e1eee9!important}
+.signal{background:#fff}
+.nav{background:transparent}
+.top{display:none!important}
+
+
+/* ORGANIC GREEN PALETTE — matched to the reference site's original visual language */
+body{background:#f5f2eb!important;color:#171b1c!important}
+.slide{background:#f5f2eb!important}
+#why{background:#e8eee9!important}
+#method{background:#fffdf8!important}
+#research{background:#e8eee9!important}
+#join{background:#075d4f!important;color:#fff!important}
+#join .eyebrow,#join .h2,#join .copy,#join .mini-note{color:#fff!important}
+#join .copy{color:#d5e8e1!important}
+#join .formbox{background:#fffdf8!important;color:#171b1c!important}
+footer{background:#171b1c!important;color:#d7dfdc!important}
+.card,.paper,.bias,.step{background:#fffdf8!important}
+.chart{background:linear-gradient(#fffdf8,#f0f4f1)!important}
+.verdict{background:#e1eee9!important}
+.signal{background:#fffdf8!important}
+.nav{background:transparent!important}
+
+
+#join *, footer *{border-color:rgba(255,255,255,.18)}
+#join label{color:#171b1c!important}
+
+</style>
+</head>
+<body>
+
+<header class="wrap nav">
+  <a class="brand" href="#top"><span class="logo"></span>RiskOfSelf</a>
+  <nav><a href="#why">Why</a><a href="#method">Method</a><a href="#research">Research</a><a href="#join">Join</a></nav>
+  <a class="navbtn" href="#join">Join research</a>
+</header>
+<main id="top">
+<section class="slide hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">Behavioral finance × AI</p>
+      <h1>The market isn't the only <em>risk.</em></h1>
+      <p class="lede">RiskOfSelf explores whether an AI decision check can help investors recognize emotional and behavioral patterns <strong>before</strong> they act — not after.</p>
+      <div class="actions"><a class="btn" href="#join">Join the research ↗</a><a class="link" href="#method">See the idea ↓</a></div>
+      <p class="mini-note">No brokerage connection. No trading credentials. No promise of returns. <strong>Not financial advice.</strong></p>
+    </div>
+    <div class="card" aria-label="Illustrative trading decision interface">
+      <div class="card-head"><span>Decision check</span><span>Concept · 01</span></div>
+      <div class="screen">
+        <div class="ticker"><div><small>Considering</small><br><strong>NVDA</strong></div><div class="price"><strong>$181.42</strong><br><span class="up">+8.7% today</span></div></div>
+        <div class="chart"><svg viewBox="0 0 600 220" preserveAspectRatio="none" aria-hidden="true"><defs><pattern id="grid" width="60" height="44" patternUnits="userSpaceOnUse"><path d="M60 0H0V44" fill="none" stroke="#e5e0d7" stroke-width="1"/></pattern></defs><rect width="600" height="220" fill="url(#grid)"/><path d="M0 172 C35 165,45 180,72 153 S118 135,145 145 S185 119,210 130 S245 103,274 115 S314 88,340 102 S376 72,404 85 S448 45,472 64 S515 31,545 46 S574 26,600 14" fill="none" stroke="#244a70" stroke-width="5"/><path d="M0 192 C80 184,120 180,190 175 S310 161,390 148 S510 137,600 121" fill="none" stroke="#e7763d" stroke-width="2" stroke-dasharray="7 7"/></svg></div>
+        <div class="signal"><div class="signal-row"><span>Market context</span><span style="color:var(--green2)">Positive</span></div><div class="bar"><i style="width:72%;background:var(--green)"></i></div></div>
+        <div class="signal"><div class="signal-row"><span>Your behavioral pattern</span><span style="color:var(--orange)">FOMO risk</span></div><div class="bar"><i></i></div></div>
+        <div class="verdict"><strong>Pause before acting.</strong><p>Illustrative intervention: review your thesis and check whether the recent price move is influencing the decision.</p></div>
+      </div>
+      <div class="card-foot"><span>Illustrative interface</span><span>Not financial advice.</span></div>
+    </div>
+  </div>
+</section>
+<section class="slide" id="why"><div class="wrap two"><div><p class="eyebrow">02 · The problem</p><h2 class="h2">We ask AI what to buy. We rarely ask what is driving us.</h2></div><div><p class="copy">Trading tools mostly focus on <strong>market information</strong>: prices, news, charts and signals. But a rational thesis can still be distorted by FOMO, loss aversion, overconfidence or confirmation bias.</p><p class="copy">RiskOfSelf tests a different hypothesis: <strong>a trader's behavioral profile should influence the decision check before a trade, not only the post-trade analysis.</strong></p><div class="bias-grid"><div class="bias"><span class="num">01</span><h3>FOMO</h3><p>“If I don't buy now, I'll miss it.”</p></div><div class="bias"><span class="num">02</span><h3>Loss aversion</h3><p>A loss feels heavier than an equivalent gain.</p></div><div class="bias"><span class="num">03</span><h3>Overconfidence</h3><p>Confidence grows faster than evidence.</p></div><div class="bias"><span class="num">04</span><h3>Confirmation bias</h3><p>We search for evidence that agrees with us.</p></div></div></div></div></section>
+<section class="slide" id="method"><div class="wrap"><p class="eyebrow">03 · The experiment</p><h2 class="h2">A second opinion about the decision — not a prediction of the market.</h2><div class="method"><div class="step"><b>01</b><h3>Build a profile</h3><p>Learn from decision history, stated reasoning and recurring patterns.</p></div><div class="step"><b>02</b><h3>Check the moment</h3><p>When a person is about to act, compare the current decision with their behavioral patterns.</p></div><div class="step"><b>03</b><h3>Intervene</h3><p>Surface one explainable concern and invite a pause — the user keeps the final decision.</p></div><div class="step"><b>04</b><h3>Measure</h3><p>Test whether the intervention changes decision quality instead of assuming the AI is right.</p></div></div><p class="mini-note">The research is about decision process, not guaranteed returns. A profitable trade can be lucky; a losing trade can be rational.</p></div></section>
+<section class="slide" id="research"><div class="wrap research-grid"><div><p class="eyebrow">04 · The research question</p><h2 class="h2">Can AI help people make decisions they would still endorse tomorrow?</h2><p class="copy">That is the hypothesis. The first version is intentionally small: collect voluntary research feedback, test the intervention, publish the prototype openly, and let the evidence decide whether the idea deserves to become a real product.</p></div><aside class="paper"><small>RiskOfSelf · working premise · v0.1</small><hr><blockquote>“The goal is not to build an AI that tells people what to buy. The goal is to test whether AI can help people understand the decision they are about to make.”</blockquote><cite>— RiskOfSelf research premise</cite></aside></div></section>
+<section class="slide" id="join"><div class="wrap join-grid"><div><p class="eyebrow">05 · Join the first cohort</p><h2 class="h2">Help test the idea before it becomes a product.</h2><p class="copy">Tell us who you are and what kind of decision you struggle with. We are looking for investors, traders, students, researchers and builders willing to test an early concept.</p><p class="mini-note"><strong>No brokerage credentials are requested.</strong> This form is for research interest and early-access contact only.</p></div><div class="formbox"><form id="waitlist" action="https://formspree.io/f/xdenwqjo" method="POST">
+  <label for="email">Email address</label>
+  <input id="email" name="email" type="email" maxlength="254"
+         placeholder="you@example.com" autocomplete="email" required>
+
+  <label for="role">I am a…</label>
+  <select id="role" name="role" required>
+    <option value="">Choose one</option>
+    <option>Investor</option>
+    <option>Trader</option>
+    <option>Student / researcher</option>
+    <option>Developer / builder</option>
+    <option>Just curious</option>
+  </select>
+
+  <label for="challenge">The decision I struggle with most</label>
+  <input id="challenge" name="challenge" maxlength="160"
+         placeholder="e.g. FOMO, cutting losses…">
+
+  <button class="btn full" type="submit">Request early access ↗</button>
+
+  <p class="privacy">🔒 Your email is used only to contact you about this research. Never sold, never shared.</p>
+</form></div></div></section>
+</main>
+<footer><div class="wrap"><div class="foot"><span>© 2026 RiskOfSelf · Independent research project</span><span>Not financial advice.</span></div><div class="legal">Research participation is voluntary. The prototype is experimental and does not provide personalized investment advice, execute trades, or guarantee outcomes. Do not submit brokerage passwords, API keys, payment information or other sensitive credentials.</div></div></footer>
+
+</body></html>
